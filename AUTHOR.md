@@ -5,7 +5,7 @@ B.Tech in Artificial Intelligence & Machine Learning
 Asansol Engineering College  
 
 📧 Email: ajaychakraborty395@gmail.com  
-📌 GitHub: https://github.com/ShreyosiKonar  
+📌 GitHub: (https://github.com/AjayChakraborty2003/AI-Based-Automated-UML-Diagram-Generator) 
 🔗 LinkedIn: (Add your LinkedIn link here)
 
 ---
